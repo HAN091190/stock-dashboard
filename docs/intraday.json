@@ -257,46 +257,46 @@
    "at": "10:25"
   }
  ],
- "updated": "2026-11-30 11:43",
+ "updated": "2026-11-30 12:57",
  "holdings": [
   {
    "code": "0050",
    "name": "元大台灣50",
-   "price": 96.65,
-   "change_pct": 4.6,
+   "price": 96.6,
+   "change_pct": 4.55,
    "score": 3,
    "verdict": "中性偏多",
    "ma20": 95.4,
    "stop": 83.15,
    "holding": true,
-   "time": "11:42:09",
-   "return_pct": 46.11
+   "time": "12:56:49",
+   "return_pct": 46.03
   },
   {
    "code": "00631L",
    "name": "元大台灣50正2",
-   "price": 27.66,
-   "change_pct": 8.9,
+   "price": 27.65,
+   "change_pct": 8.86,
    "score": 5,
    "verdict": "偏多",
    "ma20": 27.59,
    "stop": 20.06,
    "holding": true,
-   "time": "11:42:29",
-   "return_pct": -13.48
+   "time": "12:56:24",
+   "return_pct": -13.51
   },
   {
    "code": "1303",
    "name": "南亞",
-   "price": 256.5,
-   "change_pct": 6.43,
+   "price": 254.0,
+   "change_pct": 5.39,
    "score": 1,
    "verdict": "中性",
-   "ma20": 258.25,
+   "ma20": 258.12,
    "stop": 189.07,
    "holding": true,
-   "time": "11:42:00",
-   "return_pct": 236.13
+   "time": "12:56:55",
+   "return_pct": 232.85
   },
   {
    "code": "1560",
@@ -308,59 +308,59 @@
    "ma20": 667.9,
    "stop": 530.71,
    "holding": true,
-   "time": "11:43:09",
+   "time": "12:56:00",
    "return_pct": 60.28
   },
   {
    "code": "2308",
    "name": "台達電",
-   "price": 1185.0,
-   "change_pct": 5.33,
+   "price": 1180.0,
+   "change_pct": 4.89,
    "score": 1,
    "verdict": "中性",
-   "ma20": 1129.0,
+   "ma20": 1128.75,
    "stop": 928.14,
    "holding": true,
-   "time": "11:42:05",
-   "return_pct": -34.2
+   "time": "12:57:00",
+   "return_pct": -34.48
   },
   {
    "code": "2330",
    "name": "台積電",
-   "price": 2270.0,
-   "change_pct": 4.13,
+   "price": 2275.0,
+   "change_pct": 4.36,
    "score": 3,
    "verdict": "中性偏多",
-   "ma20": 2210.0,
+   "ma20": 2210.25,
    "stop": 1978.57,
    "holding": true,
-   "time": "11:43:00",
-   "return_pct": 21.6
+   "time": "12:57:00",
+   "return_pct": 21.86
   },
   {
    "code": "2449",
    "name": "京元電子",
-   "price": 193.5,
-   "change_pct": 5.16,
+   "price": 192.0,
+   "change_pct": 4.35,
    "score": 0,
    "verdict": "中性",
-   "ma20": 199.78,
+   "ma20": 199.7,
    "stop": 150.71,
    "holding": true,
-   "time": "11:42:01"
+   "time": "12:56:16"
   },
   {
    "code": "2454",
    "name": "聯發科",
-   "price": 3975.0,
-   "change_pct": 8.02,
+   "price": 3970.0,
+   "change_pct": 7.88,
    "score": 3,
    "verdict": "中性偏多",
-   "ma20": 3757.0,
+   "ma20": 3756.75,
    "stop": 3052.14,
    "holding": true,
-   "time": "11:42:01",
-   "return_pct": 135.5
+   "time": "12:56:26",
+   "return_pct": 135.2
   },
   {
    "code": "2492",
@@ -372,7 +372,7 @@
    "ma20": 247.53,
    "stop": 160.93,
    "holding": true,
-   "time": "11:42:01",
+   "time": "12:55:27",
    "return_pct": -24.15
   },
   {
@@ -385,34 +385,34 @@
    "ma20": 414.38,
    "stop": 277.79,
    "holding": true,
-   "time": "11:40:33",
+   "time": "12:55:31",
    "return_pct": -39.73
   },
   {
    "code": "4989",
    "name": "榮科",
-   "price": 47.15,
-   "change_pct": 9.27,
+   "price": 47.45,
+   "change_pct": 9.97,
    "score": 0,
    "verdict": "中性",
-   "ma20": 51.08,
+   "ma20": 51.09,
    "stop": 33.99,
    "holding": true,
-   "time": "11:42:02",
-   "return_pct": -22.6
+   "time": "12:56:42",
+   "return_pct": -22.11
   },
   {
    "code": "6488",
    "name": "環球晶",
-   "price": 558.0,
-   "change_pct": 9.2,
+   "price": 562.0,
+   "change_pct": 9.98,
    "score": 2,
    "verdict": "中性偏多",
-   "ma20": 553.55,
+   "ma20": 553.75,
    "stop": 412.79,
    "holding": true,
-   "time": "11:41:57",
-   "return_pct": -22.5
+   "time": "12:57:07",
+   "return_pct": -21.94
   },
   {
    "code": "8299",
@@ -424,7 +424,7 @@
    "ma20": 1580.5,
    "stop": 1317.14,
    "holding": true,
-   "time": "11:41:36",
+   "time": "12:55:16",
    "return_pct": -18.28
   },
   {
@@ -437,7 +437,7 @@
    "ma20": 313.38,
    "stop": 198.5,
    "holding": true,
-   "time": "11:42:12",
+   "time": "12:56:35",
    "return_pct": -37.82
   }
  ]
