@@ -38,6 +38,16 @@ CPI、非農的「公布日期」無法自動抓取（BLS 網站阻擋程式存�
 `{"date": "2026-12-10", "event": "美國 11 月 CPI 公布（台灣時間 21:30）"}`。
 新聞關鍵字可在 `news_topics` 調整。
 
+## 融資 vs 大盤跌幅（自高點起算）
+
+每個交易日晚上 21:40（22:40 再補抓一次），GitHub Actions 執行 `margin_dd.py`：
+
+- 從證交所抓高點以來每天的加權指數收盤與上市融資餘額，寫入 `docs/margin_dd.json`
+- 網頁「融資 vs 大盤跌幅」區塊畫雙軸線圖：左軸＝融資餘額較高點日減少 %，右軸＝大盤距高點跌幅 %（兩軸同刻度）
+- 當天融資公布後用 LINE 推播一則簡訊（融資餘額、兩個 % 與圖的連結）
+
+`config.json` 的 `margin_dd`：`peak_date` 從哪天開始找高點（之後創新高會自動改用新高點）、`line_push` 是否推播。
+
 ## 設定持股（不公開成本）
 
 到 repo 的 **Settings → Secrets and variables → Actions → New repository secret**，

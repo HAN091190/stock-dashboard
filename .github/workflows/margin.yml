@@ -1,0 +1,44 @@
+name: 融資 vs 大盤跌幅
+
+on:
+  schedule:
+    # 週一到週五 台灣時間 21:40 與 22:40（融資約 21:00 公布；第二次是補抓，已更新就不會重複推播）
+    - cron: "40 13,14 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  margin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
+      LINE_USER_ID: ${{ secrets.LINE_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: 更新融資與大盤跌幅
+        run: python margin_dd.py
+      - name: 提交結果
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/margin_dd.json
+          git diff --cached --quiet && exit 0
+          git commit -m "融資 vs 大盤跌幅 $(TZ=Asia/Taipei date +%F)"
+          git pull --rebase -q && git push
+      - name: LINE 推播（融資公布）
+        if: hashFiles('margin_alert.md') != '' && env.LINE_CHANNEL_ACCESS_TOKEN != ''
+        continue-on-error: true
+        run: python notify_line.py margin_alert.md

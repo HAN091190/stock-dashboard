@@ -107,6 +107,15 @@ tr:last-child td { border-bottom: 0; }
     <div class="card tablewrap" id="chips-hist" style="margin-top:12px"></div>
   </section>
 
+  <section id="margin-dd" hidden>
+    <h2>融資 vs 大盤跌幅 <small id="mdd-sub"></small></h2>
+    <div class="card">
+      <div class="tiles" id="mdd-tiles" style="margin-bottom:12px"></div>
+      <div class="stats"><span><b style="color:var(--accent)">━</b> 融資餘額較高點日減少 %（左軸）</span><span><b style="color:var(--up)">┅</b> 大盤距高點跌幅 %（右軸）</span></div>
+      <div style="position:relative;width:100%;height:320px"><canvas id="mdd-chart" role="img" aria-label="融資餘額減少百分比與大盤距高點跌幅的雙軸折線圖"></canvas></div>
+    </div>
+  </section>
+
   <h2>我的持股 <small>持有中的股票今日訊號</small></h2>
   <div class="grid" id="holdings"></div>
 
@@ -137,6 +146,7 @@ tr:last-child td { border-bottom: 0; }
     是觀察方向而非預測，隔夜美股與突發消息常會改變結果。
   </p>
 </main>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <script>
 const fmt = (n, d = 2) => Number(n).toLocaleString("zh-TW", { minimumFractionDigits: d, maximumFractionDigits: d });
 const cls = n => n > 0 ? "up" : n < 0 ? "down" : "";
@@ -257,6 +267,38 @@ function renderChips(c, market) {
       <td>${r.mg != null ? fmt(r.mg, 1) : "—"}</td><td class="${cls(r.fx)}">${r.fx != null ? yi(r.fx) : "—"}</td>
       <td class="${cls(r.fu)}">${lots(r.fu)}</td><td>${r.pc != null ? fmt(r.pc, 1) + "%" : "—"}</td></tr>`; }).join("")}</tbody></table>` : "";
 }
+
+function renderMarginDD(m) {
+  if (!m || !m.days || !m.days.length || !window.Chart) return;
+  const $ = id => document.getElementById(id);
+  const days = m.days, last = days[days.length - 1], pk = m.peak;
+  const minDd = Math.min(...days.map(d => d.dd_pct)), minMg = Math.min(...days.map(d => d.mg_pct));
+  $("margin-dd").hidden = false;
+  $("mdd-sub").textContent = `自 ${pk.date.slice(5)} 高點起算・最新 ${last.date.slice(5)}・每晚 21:40 更新`;
+  const tile = (t, v, c) => `<div class="tile"><div class="t">${t}</div><div class="v ${cls(v)}">${sign(v)}</div><div class="c" style="color:var(--muted)">${c}</div></div>`;
+  $("mdd-tiles").innerHTML = tile("融資餘額較高點日", last.mg_pct, `${fmt(pk.margin_bn, 0)} → ${fmt(last.margin_bn, 0)} 億`)
+    + tile("大盤距高點", last.dd_pct, `最深 ${sign(minDd)}`)
+    + tile("差距（融資 − 大盤）", +(last.mg_pct - last.dd_pct).toFixed(2), "負值 = 融資退得比指數多");
+  const css = getComputedStyle(document.documentElement);
+  const v = k => css.getPropertyValue(k).trim();
+  const blue = v("--accent"), red = v("--up"), muted = v("--muted"), grid = v("--line");
+  const lo = Math.floor(Math.min(minDd, minMg, 0) / 5) * 5 - 5, hi = 5;
+  const pctTick = n => n.toFixed(0) + "%";
+  const axis = (pos, color, text) => ({ position: pos, min: lo, max: hi, grid: { color: pos === "left" ? grid : "transparent" },
+    ticks: { color, callback: pctTick }, title: { display: true, text, color } });
+  new Chart($("mdd-chart"), {
+    type: "line",
+    data: { labels: days.map(d => d.date.slice(5).replace("-", "/")), datasets: [
+      { label: "融資減少", data: days.map(d => d.mg_pct), yAxisID: "y", borderColor: blue, backgroundColor: blue },
+      { label: "大盤跌幅", data: days.map(d => d.dd_pct), yAxisID: "y1", borderColor: red, backgroundColor: red, borderDash: [6, 4] }] },
+    options: { responsive: true, maintainAspectRatio: false, interaction: { mode: "index", intersect: false },
+      elements: { point: { radius: 0, hoverRadius: 4 }, line: { borderWidth: 2 } },
+      plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => `${c.dataset.label} ${c.parsed.y.toFixed(1)}%` } } },
+      scales: { x: { grid: { display: false }, ticks: { color: muted, maxRotation: 0, autoSkipPadding: 12 } },
+        y: axis("left", blue, "融資減少 %"), y1: axis("right", red, "大盤跌幅 %") } }
+  });
+}
+fetch("margin_dd.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).then(renderMarginDD).catch(() => {});
 
 fetch("intraday.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).then(s => {
   if (!s) return;
