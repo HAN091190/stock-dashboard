@@ -7,6 +7,7 @@
   "2308|▼虧損已達  停損線（）",
   "2492|▼盤中急跌",
   "2492|▼虧損已達  停損線（）",
+  "3029|▲帶量上漲（量 >  倍均量）",
   "3029|▲突破  日高點",
   "3163|▲ 日線黃金交叉月線",
   "3163|▼盤中急跌",
@@ -27,6 +28,23 @@
   "8358|▼虧損已達  停損線（）"
  ],
  "alerts": [
+  {
+   "code": "3029",
+   "name": "零壹",
+   "price": 148.0,
+   "change_pct": 7.25,
+   "score": 6,
+   "verdict": "偏多",
+   "ma20": 123.35,
+   "stop": 119.29,
+   "holding": false,
+   "time": "12:22:01",
+   "action": "進場訊號",
+   "signals": [
+    "▲帶量上漲（量 > 1.5 倍均量）"
+   ],
+   "at": "12:22"
+  },
   {
    "code": "00631L",
    "name": "元大台灣50正2",
@@ -300,72 +318,72 @@
    "at": "11:03"
   }
  ],
- "updated": "2026-12-04 11:03",
+ "updated": "2026-12-04 12:22",
  "holdings": [
   {
    "code": "0050",
    "name": "元大台灣50",
-   "price": 97.45,
-   "change_pct": 0.15,
+   "price": 97.0,
+   "change_pct": -0.31,
    "score": 3,
    "verdict": "中性偏多",
-   "ma20": 95.16,
+   "ma20": 95.14,
    "stop": 87.87,
    "holding": true,
-   "time": "11:03:34",
-   "return_pct": 47.32
+   "time": "12:22:14",
+   "return_pct": 46.64
   },
   {
    "code": "00631L",
    "name": "元大台灣50正2",
-   "price": 28.05,
-   "change_pct": 0.39,
+   "price": 27.88,
+   "change_pct": -0.21,
    "score": 3,
    "verdict": "中性偏多",
-   "ma20": 27.23,
+   "ma20": 27.22,
    "stop": 22.62,
    "holding": true,
-   "time": "11:03:24",
-   "return_pct": -12.26
+   "time": "12:21:59",
+   "return_pct": -12.79
   },
   {
    "code": "1303",
    "name": "南亞",
-   "price": 268.0,
-   "change_pct": -2.37,
+   "price": 263.5,
+   "change_pct": -4.01,
    "score": 3,
    "verdict": "中性偏多",
-   "ma20": 259.75,
+   "ma20": 259.52,
    "stop": 224.14,
    "holding": true,
-   "time": "11:03:50",
-   "return_pct": 251.2
+   "time": "12:22:00",
+   "return_pct": 245.3
   },
   {
    "code": "1560",
    "name": "中砂",
-   "price": 747.0,
-   "change_pct": -1.97,
+   "price": 740.0,
+   "change_pct": -2.89,
    "score": 1,
    "verdict": "中性",
-   "ma20": 670.4,
+   "ma20": 670.05,
    "stop": 637.43,
    "holding": true,
-   "time": "11:02:00",
-   "return_pct": 66.3
+   "time": "12:22:00",
+   "return_pct": 64.74
   },
   {
    "code": "2308",
    "name": "台達電",
-   "price": 1225.0,
-   "change_pct": -0.81,
+   "price": 1200.0,
+   "change_pct": -2.83,
    "score": 1,
    "verdict": "中性",
-   "ma20": 1131.75,
+   "ma20": 1130.5,
    "stop": 1039.57,
    "holding": true,
-   "time": "11:03:40",
-   "return_pct": -31.98
+   "time": "12:22:00",
+   "return_pct": -33.37
   },
   {
    "code": "2330",
@@ -377,33 +395,33 @@
    "ma20": 2223.25,
    "stop": 2110.71,
    "holding": true,
-   "time": "11:03:50",
+   "time": "12:22:00",
    "return_pct": 22.13
   },
   {
    "code": "2449",
    "name": "京元電子",
-   "price": 203.0,
-   "change_pct": -2.87,
+   "price": 202.0,
+   "change_pct": -3.35,
    "score": 3,
    "verdict": "中性偏多",
-   "ma20": 193.32,
+   "ma20": 193.28,
    "stop": 176.29,
    "holding": true,
-   "time": "11:03:35"
+   "time": "12:21:56"
   },
   {
    "code": "2454",
    "name": "聯發科",
-   "price": 3960.0,
-   "change_pct": -0.88,
+   "price": 3895.0,
+   "change_pct": -2.5,
    "score": 1,
    "verdict": "中性",
-   "ma20": 3848.0,
+   "ma20": 3844.75,
    "stop": 3386.43,
    "holding": true,
-   "time": "11:03:01",
-   "return_pct": 134.61
+   "time": "12:22:04",
+   "return_pct": 130.76
   },
   {
    "code": "2492",
@@ -415,73 +433,73 @@
    "ma20": 240.1,
    "stop": 225.79,
    "holding": true,
-   "time": "11:03:01",
+   "time": "12:22:00",
    "return_pct": -15.21
   },
   {
    "code": "3163",
    "name": "波若威",
-   "price": 417.0,
-   "change_pct": -5.44,
+   "price": 414.0,
+   "change_pct": -6.12,
    "score": 3,
    "verdict": "中性偏多",
-   "ma20": 410.25,
+   "ma20": 410.1,
    "stop": 360.14,
    "holding": true,
-   "time": "11:03:40",
-   "return_pct": -35.72
+   "time": "12:22:05",
+   "return_pct": -36.18
   },
   {
    "code": "4989",
    "name": "榮科",
-   "price": 48.85,
-   "change_pct": -4.03,
+   "price": 48.65,
+   "change_pct": -4.42,
    "score": -3,
    "verdict": "偏弱",
-   "ma20": 49.72,
+   "ma20": 49.71,
    "stop": 41.84,
    "holding": true,
-   "time": "11:03:23",
-   "return_pct": -19.81
+   "time": "12:17:38",
+   "return_pct": -20.14
   },
   {
    "code": "6488",
    "name": "環球晶",
-   "price": 583.0,
-   "change_pct": -3.16,
+   "price": 575.0,
+   "change_pct": -4.49,
    "score": 3,
    "verdict": "中性偏多",
-   "ma20": 553.15,
+   "ma20": 552.75,
    "stop": 495.5,
    "holding": true,
-   "time": "11:01:57",
-   "return_pct": -19.03
+   "time": "12:21:57",
+   "return_pct": -20.14
   },
   {
    "code": "8299",
    "name": "群聯",
-   "price": 1800.0,
-   "change_pct": -1.91,
+   "price": 1780.0,
+   "change_pct": -3.0,
    "score": 1,
    "verdict": "中性",
-   "ma20": 1619.25,
+   "ma20": 1618.25,
    "stop": 1554.29,
    "holding": true,
-   "time": "11:02:20",
-   "return_pct": -15.21
+   "time": "12:22:13",
+   "return_pct": -16.16
   },
   {
    "code": "8358",
    "name": "金居",
-   "price": 321.5,
-   "change_pct": -6.54,
+   "price": 316.5,
+   "change_pct": -7.99,
    "score": 3,
    "verdict": "中性偏多",
-   "ma20": 309.1,
+   "ma20": 308.85,
    "stop": 284.14,
    "holding": true,
-   "time": "11:03:13",
-   "return_pct": -30.35
+   "time": "12:21:57",
+   "return_pct": -31.43
   }
  ]
 }
