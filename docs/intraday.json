@@ -347,85 +347,85 @@
    "at": "10:24"
   }
  ],
- "updated": "2026-12-07 11:40",
+ "updated": "2026-12-07 12:58",
  "holdings": [
   {
    "code": "0050",
    "name": "元大台灣50",
-   "price": 92.7,
-   "change_pct": -3.84,
+   "price": 92.3,
+   "change_pct": -4.25,
    "score": -5,
    "verdict": "偏弱",
-   "ma20": 95.21,
+   "ma20": 95.19,
    "stop": 87.49,
    "holding": true,
-   "time": "11:40:04",
-   "return_pct": 40.14
+   "time": "12:58:14",
+   "return_pct": 39.53
   },
   {
    "code": "00631L",
    "name": "元大台灣50正2",
-   "price": 25.37,
-   "change_pct": -7.34,
+   "price": 25.13,
+   "change_pct": -8.22,
    "score": -2,
    "verdict": "偏弱",
-   "ma20": 27.16,
+   "ma20": 27.14,
    "stop": 22.45,
    "holding": true,
-   "time": "11:40:24",
-   "return_pct": -20.64
+   "time": "12:57:59",
+   "return_pct": -21.4
   },
   {
    "code": "1303",
    "name": "南亞",
-   "price": 239.5,
-   "change_pct": -8.94,
-   "score": -1,
-   "verdict": "中性",
-   "ma20": 258.32,
+   "price": 238.0,
+   "change_pct": -9.51,
+   "score": -2,
+   "verdict": "偏弱",
+   "ma20": 258.25,
    "stop": 214.5,
    "holding": true,
-   "time": "11:40:00",
-   "return_pct": 213.85
+   "time": "12:58:05",
+   "return_pct": 211.89
   },
   {
    "code": "1560",
    "name": "中砂",
-   "price": 715.0,
-   "change_pct": -3.25,
+   "price": 724.0,
+   "change_pct": -2.03,
    "score": 1,
    "verdict": "中性",
-   "ma20": 669.0,
+   "ma20": 669.45,
    "stop": 618.43,
    "holding": true,
-   "time": "11:40:40",
-   "return_pct": 59.17
+   "time": "12:57:58",
+   "return_pct": 61.18
   },
   {
    "code": "2308",
    "name": "台達電",
-   "price": 1085.0,
-   "change_pct": -9.58,
+   "price": 1080.0,
+   "change_pct": -10.0,
    "score": -5,
    "verdict": "偏弱",
-   "ma20": 1126.75,
+   "ma20": 1126.5,
    "stop": 1005.29,
    "holding": true,
-   "time": "11:40:00",
-   "return_pct": -39.75
+   "time": "12:58:10",
+   "return_pct": -40.03
   },
   {
    "code": "2330",
    "name": "台積電",
-   "price": 2180.0,
-   "change_pct": -3.54,
+   "price": 2165.0,
+   "change_pct": -4.2,
    "score": -5,
    "verdict": "偏弱",
-   "ma20": 2219.5,
+   "ma20": 2218.75,
    "stop": 2063.57,
    "holding": true,
-   "time": "11:40:35",
-   "return_pct": 16.78
+   "time": "12:58:00",
+   "return_pct": 15.97
   },
   {
    "code": "2449",
@@ -437,20 +437,20 @@
    "ma20": 191.8,
    "stop": 169.21,
    "holding": true,
-   "time": "11:40:50"
+   "time": "12:57:59"
   },
   {
    "code": "2454",
    "name": "聯發科",
-   "price": 3785.0,
-   "change_pct": -1.69,
+   "price": 3760.0,
+   "change_pct": -2.34,
    "score": -3,
    "verdict": "偏弱",
-   "ma20": 3845.5,
+   "ma20": 3844.25,
    "stop": 3238.57,
    "holding": true,
-   "time": "11:40:01",
-   "return_pct": 124.24
+   "time": "12:58:09",
+   "return_pct": 122.76
   },
   {
    "code": "2492",
@@ -462,7 +462,7 @@
    "ma20": 237.95,
    "stop": 216.43,
    "holding": true,
-   "time": "11:40:56",
+   "time": "12:58:01",
    "return_pct": -21.83
   },
   {
@@ -475,47 +475,47 @@
    "ma20": 407.15,
    "stop": 334.71,
    "holding": true,
-   "time": "11:40:00",
+   "time": "12:58:02",
    "return_pct": -42.35
   },
   {
    "code": "4989",
    "name": "榮科",
-   "price": 44.4,
-   "change_pct": -8.07,
+   "price": 44.35,
+   "change_pct": -8.18,
    "score": -2,
    "verdict": "偏弱",
    "ma20": 49.17,
    "stop": 39.54,
    "holding": true,
-   "time": "11:41:00",
-   "return_pct": -27.12
+   "time": "12:58:02",
+   "return_pct": -27.2
   },
   {
    "code": "6488",
    "name": "環球晶",
-   "price": 541.0,
-   "change_pct": -6.4,
+   "price": 539.0,
+   "change_pct": -6.75,
    "score": -4,
    "verdict": "偏弱",
-   "ma20": 551.8,
+   "ma20": 551.7,
    "stop": 472.79,
    "holding": true,
-   "time": "11:39:56",
-   "return_pct": -24.86
+   "time": "12:58:02",
+   "return_pct": -25.14
   },
   {
    "code": "8299",
    "name": "群聯",
-   "price": 1695.0,
-   "change_pct": -3.69,
+   "price": 1710.0,
+   "change_pct": -2.84,
    "score": 0,
    "verdict": "中性",
-   "ma20": 1619.5,
+   "ma20": 1620.25,
    "stop": 1478.57,
    "holding": true,
-   "time": "11:39:56",
-   "return_pct": -20.16
+   "time": "12:57:58",
+   "return_pct": -19.45
   },
   {
    "code": "8358",
@@ -527,7 +527,7 @@
    "ma20": 306.77,
    "stop": 261.36,
    "holding": true,
-   "time": "11:40:18",
+   "time": "12:57:58",
    "return_pct": -37.6
   }
  ]
